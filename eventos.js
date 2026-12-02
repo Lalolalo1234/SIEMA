@@ -4,7 +4,7 @@ window.SIEMA_EVENTS = {
  "metadata": {
   "title": "Mining Events Database",
   "description": "Upcoming mining conferences, exhibitions, and symposiums",
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-12-02",
   "total_events": 85,
   "source": "CeProMinDB (lalolalo1234/CeProMinDB) + SIEMA"
  },
@@ -1569,7 +1569,7 @@ window.SIEMA_EVENTS = {
    "notes": "Referencia operativa para las operaciones argentinas que entran en producción."
   },
   {
-   "id": 1022,
+   "id": 1024,
    "name": "EU Investment and Business Forum in Argentina 2026",
    "type": "Foro de inversión",
    "start_date": "2026-11-30",
@@ -1616,7 +1616,7 @@ window.SIEMA_EVENTS = {
    "notes": "Europe's largest mining investment event"
   },
   {
-   "id": 1023,
+   "id": 1025,
    "name": "WIM LATAM 2026 — Women in Mining Latinoamérica",
    "type": "Encuentro",
    "start_date": "2026-12-01",
@@ -1659,7 +1659,7 @@ window.SIEMA_EVENTS = {
    ],
    "region": "Latin America",
    "siema": true,
-   "notes": "Organizado por Panorama Minero, promotor de SIEMA. Programa (Ámbito, 17/11/2026): Consejo Federal de Minería el 2/12 (9 a 12, solo invitados) y Mesa del Litio el 3/12 (15 h, solo invitados); cóctel de CAEM el 3/12."
+   "notes": "Organizado por Panorama Minero, promotor de SIEMA. Programa (Ámbito, 17/11/2026): Consejo Federal de Minería el 2/12 (9 a 12, solo invitados) y Mesa del Litio el 3/12 (15 h, solo invitados); cóctel de CAEM el 3/12. Se presenta como «Minería: Cierre de Año 2026», por los 50 años de Panorama Minero, con la gala «La Noche de las Distinciones a la Minería» el 2/12 (cóctel 19:30, premios 20:30: Empresa Minera, Exploradora y Proveedora del Año y Mujer Minera del Año, con Women in Mining Argentina). Temas: «el día después del RIGI», financiamiento, infraestructura y cooperación con la UE y Alemania (Ámbito, 17/11/2026)."
   },
   {
    "id": 1022,
