@@ -28,7 +28,7 @@
   <div class="wrap top" style="padding-bottom:0">
     <div>
       <h1 id="ttl">SIEMA · Nota metodológica</h1>
-      <div><a href="index.html">← SIEMA</a> · <span id="ver">Versión del 24/11/2026</span></div>
+      <div><a href="index.html">← SIEMA</a> · <span id="ver">Versión del 06/12/2026</span></div>
     </div>
     <button id="lang" onclick="setLang(cur === 'es' ? 'en' : 'es')">EN</button>
   </div>
@@ -70,7 +70,8 @@
       <tr><td>RIGI, exportaciones, empleo, precios de referencia, relación cobre/aluminio, agenda</td><td>Boletín Oficial, Secretaría de Minería, LME, GFEX, SMM</td><td>Semanal (miércoles)</td></tr>
       <tr><td>Series abiertas del SIACAM</td><td>datos.gob.ar (Secretaría de Minería). La copia automática en <code>data/siacam/</code> está en preparación.</td><td>Según cada serie (mensual, trimestral o anual)</td></tr>
       <tr><td>Informes que llegan al equipo</td><td>Bandeja de entrada de SIEMA; solo se publica lo público y con revisión</td><td>Semanal (jueves)</td></tr>
-      <tr><td>Pronósticos de precios</td><td>Banco Mundial, Commodity Markets Outlook</td><td>Semestral (mayo y noviembre)</td></tr>
+      <tr><td>Pronósticos de precios</td><td>Banco Mundial, Commodity Markets Outlook</td><td>Semestral (abril y octubre)</td></tr>
+      <tr><td>Oferta y reservas mundiales; política de Estados Unidos sobre minerales críticos</td><td>USGS (Mineral Commodity Summaries y su publicación de datos en CSV, de dominio público), lista de minerales críticos de EE. UU., DOE, EXIM, DFC, USTDA, Federal Register</td><td>USGS: anual (febrero); instrumentos de EE. UU.: mensual</td></tr>
       <tr><td>Licencia social, EITI, Fraser, ITMA</td><td>Encuestas provinciales, EITI, Fraser Institute, ICD, Observatorio del RIGI, OCMAL</td><td>Cuando hay una edición nueva</td></tr>
     </tbody>
   </table>
@@ -122,7 +123,8 @@
       <tr><td>RIGI, exports, employment, reference prices, copper/aluminium ratio, events</td><td>Official Gazette, Mining Secretariat, LME, GFEX, SMM</td><td>Weekly (Wednesday)</td></tr>
       <tr><td>SIACAM open series</td><td>datos.gob.ar (Mining Secretariat). The automatic copy in <code>data/siacam/</code> is being prepared.</td><td>Per series (monthly, quarterly or annual)</td></tr>
       <tr><td>Reports reaching the team</td><td>SIEMA's inbox; only public material is published, after review</td><td>Weekly (Thursday)</td></tr>
-      <tr><td>Price forecasts</td><td>World Bank, Commodity Markets Outlook</td><td>Twice a year (May and November)</td></tr>
+      <tr><td>Price forecasts</td><td>World Bank, Commodity Markets Outlook</td><td>Twice a year (April and October)</td></tr>
+      <tr><td>World supply and reserves; US critical minerals policy</td><td>USGS (Mineral Commodity Summaries and its public-domain CSV data release), US critical minerals list, DOE, EXIM, DFC, USTDA, Federal Register</td><td>USGS: yearly (February); US instruments: monthly</td></tr>
       <tr><td>Social licence, EITI, Fraser, ITMA</td><td>Provincial surveys, EITI, Fraser Institute, ICD, RIGI Observatory, OCMAL</td><td>When a new edition is out</td></tr>
     </tbody>
   </table>
@@ -148,7 +150,7 @@
     document.querySelectorAll('[data-lang]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-lang') === l); });
     document.getElementById('lang').textContent = l === 'es' ? 'EN' : 'ES';
     document.getElementById('ttl').textContent = l === 'es' ? 'SIEMA · Nota metodológica' : 'SIEMA · Methodology note';
-    document.getElementById('ver').textContent = l === 'es' ? 'Versión del 24/11/2026' : 'Version of 24/11/2026';
+    document.getElementById('ver').textContent = l === 'es' ? 'Versión del 06/12/2026' : 'Version of 06/12/2026';
   }
   var saved = null; try { saved = localStorage.getItem('siemaLang'); } catch (e) {}
   setLang(saved === 'en' ? 'en' : 'es');
