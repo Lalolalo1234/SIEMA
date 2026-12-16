@@ -4,8 +4,8 @@ window.SIEMA_EVENTS = {
  "metadata": {
   "title": "Mining Events Database",
   "description": "Upcoming mining conferences, exhibitions, and symposiums",
-  "last_updated": "2026-12-02",
-  "total_events": 85,
+  "last_updated": "2026-12-16",
+  "total_events": 86,
   "source": "CeProMinDB (lalolalo1234/CeProMinDB) + SIEMA"
  },
  "events": [
@@ -1927,6 +1927,31 @@ window.SIEMA_EVENTS = {
    "region": "Latin America",
    "siema": true,
    "notes": "Agenda ESG y de licencia social, central para el litio y el cobre argentinos."
+  },
+  {
+   "id": 1026,
+   "name": "GeoExplora 2027",
+   "type": "Congreso",
+   "start_date": "2027-05-05",
+   "end_date": "2027-05-07",
+   "city": "Lima",
+   "country": "Peru",
+   "venue": "Centro de Convenciones Ing. Antonio Blanco Blasco",
+   "organizer": "Colegio de Ingenieros del Perú, Consejo Departamental de Lima",
+   "website": "https://geoexplora.ciplima.org.pe/",
+   "focus": [
+    "exploración minera",
+    "geofísica",
+    "inteligencia artificial",
+    "petróleo y gas"
+   ],
+   "commodities": [
+    "copper",
+    "gold"
+   ],
+   "region": "Latin America",
+   "siema": true,
+   "notes": "Exploración minera y energética en Perú, competidor directo de Argentina por el capital de exploración (Andina, 12/2026)."
   },
   {
    "id": 1014,
