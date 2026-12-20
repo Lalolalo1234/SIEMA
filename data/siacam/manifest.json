@@ -1,0 +1,456 @@
+{
+ "generated": "2026-12-20T20:23:21Z",
+ "source": "datos.gob.ar (Secretaría de Minería, SIACAM)",
+ "method": "navegador (red argentina)",
+ "datasets": [
+  {
+   "title": "Minería Comparada (SIACAM)",
+   "id": "mineria-comparada-siacam",
+   "modified": "2026-11-20T15:22:08",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Tasa de pobreza en los trabajadores por rama (en %), promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaPobreza.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/tasa-de-pobreza-en-los-trabajadores-por-rama-en-promedio-2016-2021.csv",
+     "rows": 24,
+     "sha256": "847a0f76bf925dd3",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Categorías ocupacionales por rama (en %), promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparaCategoriasOcupacionales.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/categorias-ocupacionales-por-rama-en-promedio-2016-2021.csv",
+     "rows": 23,
+     "sha256": "dfdad032051b32eb",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Calificación del puesto de trabajo por rama (en %), promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaCalificaciones.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/calificacion-del-puesto-de-trabajo-por-rama-en-promedio-2016-2021.csv",
+     "rows": 24,
+     "sha256": "8ad19aad46fca68c",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Lugar de nacimiento de los ocupados según rama, promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaLugarDeNacimiento.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/lugar-de-nacimiento-de-los-ocupados-segun-rama-promedio-2016-2021.csv",
+     "rows": 23,
+     "sha256": "bcb37ecac5b85c66",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Horas trabajadas semanalmente por sector de la economía",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaHorasTrabajadas.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/horas-trabajadas-semanalmente-por-sector-de-la-economia.csv",
+     "rows": 23,
+     "sha256": "76e0f443ecb26c9d",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Nivel educativo de ocupados por rama de la economía, promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaNivelEducativo.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/nivel-educativo-de-ocupados-por-rama-de-la-economia-promedio-2016-2021.csv",
+     "rows": 23,
+     "sha256": "5dcec5fae7c66d44",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Composición etaria de los ocupados por rama, promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaComposicionEtaria.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/composicion-etaria-de-los-ocupados-por-rama-promedio-2016-2021.csv",
+     "rows": 23,
+     "sha256": "5d2c079c41463ff4",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Tamaño del hogar por rama de la economía, promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaTamanioHogares.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/tamano-del-hogar-por-rama-de-la-economia-promedio-2016-2021.csv",
+     "rows": 23,
+     "sha256": "91f02da1145b5023",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Estado civil de los ocupados por rama, promedio 2016-2021",
+     "url": "https://www.mecon.gob.ar/dataset/MineriaComparada/MineriaComparadaEstadoCivil.csv",
+     "file": "data/siacam/raw/mineria-comparada-siacam/estado-civil-de-los-ocupados-por-rama-promedio-2016-2021.csv",
+     "rows": 23,
+     "sha256": "94836b019b328d65",
+     "modified": "2022-12-07"
+    }
+   ]
+  },
+  {
+   "title": "Cantidad de empresas mineras (SIACAM)",
+   "id": "cantidad-de-empresas-mineras-siacam",
+   "modified": "2026-11-25T18:05:59",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Cantidad de empresas mineras en Argentina",
+     "url": "https://www.mecon.gob.ar/dataset/empresas_cantidad_mineras.csv",
+     "file": "data/siacam/raw/cantidad-de-empresas-mineras-siacam/cantidad-de-empresas-mineras-en-argentina.csv",
+     "rows": 1631,
+     "sha256": "154ba0c851af6b57",
+     "modified": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "title": "Empleo del Sector Minero (SIACAM)",
+   "id": "empleo-del-sector-minero-siacam",
+   "modified": "2026-11-25T18:05:57",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Cantidad de trabajadores del sector minero, por rubro y género",
+     "url": "https://www.mecon.gob.ar/dataset/Empleo-rubro-genero-prov.csv",
+     "file": "data/siacam/raw/empleo-del-sector-minero-siacam/cantidad-de-trabajadores-del-sector-minero-por-rubro-y-genero.csv",
+     "rows": 47239,
+     "sha256": "a163f559c948ec01",
+     "modified": "2026-11-06"
+    },
+    {
+     "name": "Empleo minero por rubro de la actividad",
+     "url": "https://www.mecon.gob.ar/dataset/Empleo-rubro-prov.csv",
+     "file": "data/siacam/raw/empleo-del-sector-minero-siacam/empleo-minero-por-rubro-de-la-actividad.csv",
+     "rows": 1631,
+     "sha256": "5a7bbecc4a5c40b4",
+     "modified": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "title": "Exportaciones argentinas de litio (SIACAM)",
+   "id": "exportaciones-argentinas-de-litio-siacam",
+   "modified": "2026-11-25T18:06:02",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Exportaciones argentinas de litio",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Exportaciones-litio.csv",
+     "file": "data/siacam/raw/exportaciones-argentinas-de-litio-siacam/exportaciones-argentinas-de-litio.csv",
+     "rows": 26,
+     "sha256": "2291fae48d8f2dc7",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Exportaciones argentinas de litio por destino",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Exportaciones-por-destino-litio.csv",
+     "file": "data/siacam/raw/exportaciones-argentinas-de-litio-siacam/exportaciones-argentinas-de-litio-por-destino.csv",
+     "rows": 120,
+     "sha256": "ac9c0b899eb91bc4",
+     "modified": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "title": "Compras Realizadas por Empresas Mineras (SIACAM)",
+   "id": "compras-realizadas-por-empresas-mineras-siacam",
+   "modified": "2026-11-20T15:22:09",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Compras por rama vendedora agrupada, 2019",
+     "url": "https://www.mecon.gob.ar/dataset/Proveedores/Compras-por-rama-vendedora-agrupada.csv",
+     "file": "data/siacam/raw/compras-realizadas-por-empresas-mineras-siacam/compras-por-rama-vendedora-agrupada-2019.csv",
+     "rows": 15,
+     "sha256": "440183aa6cc12aec",
+     "modified": "2022-12-07"
+    },
+    {
+     "name": "Compras por rama minera compradora, 2019",
+     "url": "https://www.mecon.gob.ar/dataset/Proveedores/Compras-por-rama-minera-compradora.csv",
+     "file": "data/siacam/raw/compras-realizadas-por-empresas-mineras-siacam/compras-por-rama-minera-compradora-2019.csv",
+     "rows": 13,
+     "sha256": "539d7fe170f208be",
+     "modified": "2022-12-07"
+    }
+   ]
+  },
+  {
+   "title": "Comercio de Minerales de Argentina (SIACAM)",
+   "id": "comercio-de-minerales-de-argentina-siacam",
+   "modified": "2026-11-25T18:06:06",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Importaciones de minerales de Argentina",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/impominerales-siacam.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/importaciones-de-minerales-de-argentina.csv",
+     "rows": 102533,
+     "sha256": "709e40bd2dd610a3",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Exportaciones de minerales de Argentina",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/expominerales-siacam.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/exportaciones-de-minerales-de-argentina.csv",
+     "rows": 17752,
+     "sha256": "d0ffe7b0978c85c0",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Exportaciones mineras de Argentina por sector",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/expo-mineria-por-sector.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/exportaciones-mineras-de-argentina-por-sector.csv",
+     "rows": 152,
+     "sha256": "7d46eff6494d8186",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Exportaciones mineras de Argentina por provincia",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/expo-mineria-por-provincia.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/exportaciones-mineras-de-argentina-por-provincia.csv",
+     "rows": 620,
+     "sha256": "22f407d5ea4f044e",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Principales productos mineros exportados de Argentina",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/principales-productos-mineros-exportados.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/principales-productos-mineros-exportados-de-argentina.csv",
+     "rows": 192,
+     "sha256": "15a4a91b424008f6",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Balanza comercial minera de Argentina",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/balanza-comercial-mineria.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/balanza-comercial-minera-de-argentina.csv",
+     "rows": 32,
+     "sha256": "e7dfa28ff777055e",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Importaciones mineras de Argentina por sector",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/impo-mineria-por-sector.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/importaciones-mineras-de-argentina-por-sector.csv",
+     "rows": 147,
+     "sha256": "c2c52650de1196c5",
+     "modified": "2026-11-20"
+    },
+    {
+     "name": "Participación por sector en las importaciones mineras totales",
+     "url": "https://www.mecon.gob.ar/dataset/Comercio/impo-mineras-participacion.csv",
+     "file": "data/siacam/raw/comercio-de-minerales-de-argentina-siacam/participacion-por-sector-en-las-importaciones-mineras-totales.csv",
+     "rows": 147,
+     "sha256": "ac2b542cacc2e31b",
+     "modified": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "title": "Precios Internacionales de Minerales del SIACAM",
+   "id": "precios-internacionales-de-minerales-del-siacam",
+   "modified": "2026-11-25T18:05:56",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Precios Internacionales de Minerales",
+     "url": "https://www.mecon.gob.ar/dataset/precios-internacionales/precios-internacionales-minerales.csv",
+     "file": "data/siacam/raw/precios-internacionales-de-minerales-del-siacam/precios-internacionales-de-minerales.csv",
+     "rows": 442,
+     "sha256": "0dcf7f37ced33705",
+     "modified": "2026-11-12"
+    },
+    {
+     "name": "Indices de precios Internacionales de Minerales",
+     "url": "https://www.mecon.gob.ar/dataset/precios-internacionales/precios-internacionales-minerales-indices.csv",
+     "file": "data/siacam/raw/precios-internacionales-de-minerales-del-siacam/indices-de-precios-internacionales-de-minerales.csv",
+     "rows": 442,
+     "sha256": "1344d10252e132a3",
+     "modified": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "title": "Empleos generados en proyectos de litio (SIACAM)",
+   "id": "empleos-generados-en-proyectos-de-litio-siacam",
+   "modified": "2026-11-20T15:22:05",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Empleos generados en proyectos de litio, por provincia y género",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Empleo-litio.csv",
+     "file": "data/siacam/raw/empleos-generados-en-proyectos-de-litio-siacam/empleos-generados-en-proyectos-de-litio-por-provincia-y-genero.csv",
+     "rows": 2005,
+     "sha256": "e5d438259808ab26",
+     "modified": "2026-06-09"
+    }
+   ]
+  },
+  {
+   "title": "Producción mundial de litio (Tablero global del litio - SIACAM)",
+   "id": "produccion-mundial-de-litio-tablero-global-del-litio-siacam",
+   "modified": "2026-11-20T15:22:06",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Producción mundial de litio por país",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Produccion-mundial-litio.csv",
+     "file": "data/siacam/raw/produccion-mundial-de-litio-tablero-global-del-litio-siacam/produccion-mundial-de-litio-por-pais.csv",
+     "rows": 270,
+     "sha256": "f7ad2d6a4921100c",
+     "modified": "2025-09-02"
+    }
+   ]
+  },
+  {
+   "title": "Pago de Impuestos Nacionales de Grandes Empresas Mineras (SIACAM)",
+   "id": "pago-de-impuestos-nacionales-de-grandes-empresas-mineras-siacam",
+   "modified": "2026-11-20T15:22:08",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Pago de impuestos de las grandes empresas nacionales, 2019-2023 (en millones de pesos)",
+     "url": "https://www.mecon.gob.ar/dataset/Impuestos/Impuestos-ImpuestosPesos.csv",
+     "file": "data/siacam/raw/pago-de-impuestos-nacionales-de-grandes-empresas-mineras-siacam/pago-de-impuestos-de-las-grandes-empresas-nacionales-2019-2023-en-millones-de-pe.csv",
+     "rows": 80,
+     "sha256": "4c763d8605a434d2",
+     "modified": "2025-04-11"
+    },
+    {
+     "name": "Pago de impuestos de grandes empresas nacionales, 2019-2023 (en millones de dólares)",
+     "url": "https://www.mecon.gob.ar/dataset/Impuestos/Impuestos-ImpuestosDolares.csv",
+     "file": "data/siacam/raw/pago-de-impuestos-nacionales-de-grandes-empresas-mineras-siacam/pago-de-impuestos-de-grandes-empresas-nacionales-2019-2023-en-millones-de-dolare.csv",
+     "rows": 80,
+     "sha256": "efa19256a6aeb621",
+     "modified": "2025-04-11"
+    }
+   ]
+  },
+  {
+   "title": "Demanda mundial de litio (Tablero global del litio - SIACAM)",
+   "id": "demanda-mundial-de-litio-tablero-global-del-litio-siacam",
+   "modified": "2026-11-20T15:22:05",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Demanda mundial de litio en vehículos eléctricos de pasajeros por jurisdicción",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Demanda-litio-jurisdiccion.csv",
+     "file": "data/siacam/raw/demanda-mundial-de-litio-tablero-global-del-litio-siacam/demanda-mundial-de-litio-en-vehiculos-electricos-de-pasajeros-por-jurisdiccion.csv",
+     "rows": 5,
+     "sha256": "7e854d746c0035fd",
+     "modified": "2025-09-02"
+    },
+    {
+     "name": "Demanda mundial de litio",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Demanda-mundial-litio-por-tipo.csv",
+     "file": "data/siacam/raw/demanda-mundial-de-litio-tablero-global-del-litio-siacam/demanda-mundial-de-litio.csv",
+     "rows": 3,
+     "sha256": "dd017ba8a8d10a6c",
+     "modified": "2025-09-02"
+    },
+    {
+     "name": "Demanda de litio por uso final",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Demanda-litio-uso-final.csv",
+     "file": "data/siacam/raw/demanda-mundial-de-litio-tablero-global-del-litio-siacam/demanda-de-litio-por-uso-final.csv",
+     "rows": 6,
+     "sha256": "0e2893813968fbde",
+     "modified": "2025-09-02"
+    }
+   ]
+  },
+  {
+   "title": "Recursos y reservas de litio (Tablero global del litio - SIACAM)",
+   "id": "recursos-y-reservas-de-litio-tablero-global-del-litio-siacam",
+   "modified": "2026-11-20T15:22:06",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Recursos y reservas mundiales de litio",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Recursos-reservas.csv",
+     "file": "data/siacam/raw/recursos-y-reservas-de-litio-tablero-global-del-litio-siacam/recursos-y-reservas-mundiales-de-litio.csv",
+     "rows": 286,
+     "sha256": "1837e9289d542a2c",
+     "modified": "2025-09-02"
+    }
+   ]
+  },
+  {
+   "title": "Proyectos de litio en el mundo (Tablero global del litio - SIACAM)",
+   "id": "proyectos-de-litio-en-el-mundo-tablero-global-del-litio-siacam",
+   "modified": "2026-11-20T15:22:04",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Proyectos en producción de litio en el mundo (2024)",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Proyectos-de-litio-en-el-mundo.csv",
+     "file": "data/siacam/raw/proyectos-de-litio-en-el-mundo-tablero-global-del-litio-siacam/proyectos-en-produccion-de-litio-en-el-mundo-2024.csv",
+     "rows": 20,
+     "sha256": "d5c451758923622d",
+     "modified": "2025-09-02"
+    }
+   ]
+  },
+  {
+   "title": "Anuncios de Inversión en el Sector Minero de Argentina del SIACAM (discontinuado)",
+   "id": "anuncios-de-inversion-en-el-sector-minero-de-argentina-del-siacam-discontinuado",
+   "modified": "2026-11-25T18:06:08",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Anuncios de Inversión en el Sector Minero",
+     "url": "https://www.mecon.gob.ar/dataset/Anuncios-de-inversion.csv",
+     "file": "data/siacam/raw/anuncios-de-inversion-en-el-sector-minero-de-argentina-del-siacam-discontinuado/anuncios-de-inversion-en-el-sector-minero.csv",
+     "rows": 55,
+     "sha256": "3dfec835ee6a0740",
+     "modified": "2025-11-11"
+    }
+   ]
+  },
+  {
+   "title": "Producción minera de Argentina y participación en el total de la economía (SIACAM)",
+   "id": "produccion-minera-de-argentina-y-participacion-en-el-total-de-la-economia-siacam",
+   "modified": "2026-11-25T18:06:00",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Producción minera en el Sistema de Cuentas Nacionales",
+     "url": "https://www.mecon.gob.ar/dataset/VBP-VAP-Mineria.csv",
+     "file": "data/siacam/raw/produccion-minera-de-argentina-y-participacion-en-el-total-de-la-economia-siacam/produccion-minera-en-el-sistema-de-cuentas-nacionales.csv",
+     "rows": 88,
+     "sha256": "1c056f2b220bcb7b",
+     "modified": "2026-09-16"
+    }
+   ]
+  },
+  {
+   "title": "Proyección de la demanda y oferta global de litio (Tablero global del litio - SIACAM)",
+   "id": "proyeccion-de-la-demanda-y-oferta-global-de-litio-tablero-global-del-litio-siacam",
+   "modified": "2026-11-20T15:22:06",
+   "frequency": null,
+   "resources": [
+    {
+     "name": "Proyección de oferta mundial de litio",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Proyeccion-oferta-mundial-litio.csv",
+     "file": "data/siacam/raw/proyeccion-de-la-demanda-y-oferta-global-de-litio-tablero-global-del-litio-siaca/proyeccion-de-oferta-mundial-de-litio.csv",
+     "rows": 32,
+     "sha256": "8858409fec8b753f",
+     "modified": "2025-09-02"
+    },
+    {
+     "name": "Proyección de demanda mundial de litio",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Proyeccion-demanda-mundial-litio.csv",
+     "file": "data/siacam/raw/proyeccion-de-la-demanda-y-oferta-global-de-litio-tablero-global-del-litio-siaca/proyeccion-de-demanda-mundial-de-litio.csv",
+     "rows": 32,
+     "sha256": "d84cfcdfd89de275",
+     "modified": "2025-09-02"
+    },
+    {
+     "name": "Balance neto de la oferta y demanda mundial de litio proyectadas",
+     "url": "https://www.mecon.gob.ar/dataset/Tablero-Litio/Balance-neto-oferta-demanda-mundial-litio.csv",
+     "file": "data/siacam/raw/proyeccion-de-la-demanda-y-oferta-global-de-litio-tablero-global-del-litio-siaca/balance-neto-de-la-oferta-y-demanda-mundial-de-litio-proyectadas.csv",
+     "rows": 32,
+     "sha256": "315cf5ac4e9d4650",
+     "modified": "2025-09-02"
+    }
+   ]
+  }
+ ],
+ "downloaded": "2026-11-27"
+}
