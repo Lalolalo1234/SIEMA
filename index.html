@@ -5227,8 +5227,8 @@
         fetch('data/siacam/sustentabilidad.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (j && j.rows) { TRANSP_DATA.gri = j; renderTransparencia(); } }).catch(() => {});
         // --- Datos abiertos: descargas CSV de las series de SIEMA y de las series del SIACAM (data/siacam/, acción «SIACAM semanal») ---
         const DA_I18N = {
-            es: { h2: 'Datos abiertos y método', intro: 'Descargá en CSV las series propias de SIEMA, tal como se ven hoy en el sitio. Las series oficiales del SIACAM se consultan y descargan en datos.gob.ar (enlace abajo); SIEMA prepara una copia semanal propia, que todavía no está disponible. Cómo se calcula cada índice, qué fuentes se usan y cada cuánto se actualizan está en la <a href="metodologia.html">nota metodológica</a>.', own: 'Series de SIEMA', siacam: 'Series del SIACAM', none: 'Disponibles en <a href="https://datos.gob.ar/dataset?q=SIACAM" target="_blank" rel="noopener">datos.gob.ar (búsqueda «SIACAM»)</a>, publicadas por la Secretaría de Minería.', upd: 'actualizado', rows: 'filas', files: { pulso: 'Pulsómetro: 10 ejes, 2025 y 2026', rigi: 'RIGI minero: proyectos aprobados', ls: 'Licencia social por provincia', precios: 'Precios de referencia (litio y NdPr)' }, lic: 'Las series del SIACAM tienen licencia Creative Commons Atribución 4.0: al usarlas, citar a la Secretaría de Minería.' },
-            en: { h2: 'Open data and method', intro: 'Download SIEMA\'s own series as CSV, as they appear on the site today. Official SIACAM series can be browsed and downloaded at datos.gob.ar (link below); SIEMA is preparing its own weekly copy, not yet available. How each index is calculated, which sources are used and how often they are updated is in the <a href="metodologia.html">methodology note</a>.', own: 'SIEMA series', siacam: 'SIACAM series', none: 'Available at <a href="https://datos.gob.ar/dataset?q=SIACAM" target="_blank" rel="noopener">datos.gob.ar (search «SIACAM»)</a>, published by the Mining Secretariat.', upd: 'updated', rows: 'rows', files: { pulso: 'Pulsometer: 10 axes, 2025 and 2026', rigi: 'Mining RIGI: approved projects', ls: 'Social licence by province', precios: 'Reference prices (lithium and NdPr)' }, lic: 'SIACAM series are licensed under Creative Commons Attribution 4.0: when using them, cite the Mining Secretariat.' }
+            es: { h2: 'Datos abiertos y método', intro: 'Descargá en CSV las series propias de SIEMA, tal como se ven hoy en el sitio. Abajo está también la copia de SIEMA de las series oficiales del SIACAM, bajada de datos.gob.ar el 27/11/2026; la versión vigente es siempre la de datos.gob.ar. Cómo se calcula cada índice, qué fuentes se usan y cada cuánto se actualizan está en la <a href="metodologia.html">nota metodológica</a>.', own: 'Series de SIEMA', siacam: 'Series del SIACAM', none: 'Disponibles en <a href="https://datos.gob.ar/dataset?q=SIACAM" target="_blank" rel="noopener">datos.gob.ar (búsqueda «SIACAM»)</a>, publicadas por la Secretaría de Minería.', upd: 'actualizado', rows: 'filas', files: { pulso: 'Pulsómetro: 10 ejes, 2025 y 2026', rigi: 'RIGI minero: proyectos aprobados', ls: 'Licencia social por provincia', precios: 'Precios de referencia (litio y NdPr)' }, lic: 'Las series del SIACAM tienen licencia Creative Commons Atribución 4.0: al usarlas, citar a la Secretaría de Minería.' },
+            en: { h2: 'Open data and method', intro: 'Download SIEMA\'s own series as CSV, as they appear on the site today. SIEMA\'s copy of the official SIACAM series, downloaded from datos.gob.ar on 27/11/2026, is also below; the version at datos.gob.ar always prevails. How each index is calculated, which sources are used and how often they are updated is in the <a href="metodologia.html">methodology note</a>.', own: 'SIEMA series', siacam: 'SIACAM series', none: 'Available at <a href="https://datos.gob.ar/dataset?q=SIACAM" target="_blank" rel="noopener">datos.gob.ar (search «SIACAM»)</a>, published by the Mining Secretariat.', upd: 'updated', rows: 'rows', files: { pulso: 'Pulsometer: 10 axes, 2025 and 2026', rigi: 'Mining RIGI: approved projects', ls: 'Social licence by province', precios: 'Reference prices (lithium and NdPr)' }, lic: 'SIACAM series are licensed under Creative Commons Attribution 4.0: when using them, cite the Mining Secretariat.' }
         };
         let DA_MANIFEST = null;
         function daCSV(kind) {
@@ -5331,7 +5331,7 @@
                 au: { prod: 14, cons: 1, feas: 1, pfs: 1, pea: 1, advx: 15 },
                 ag: { prod: 3, cons: 0, feas: 0, pfs: 1, pea: 2, advx: 3 }
             },
-            prod2025: { au: 1184, ag: 22.1, li: 120, liCap: 215, cu: 2.1, jobs: 40141 },
+            prod2025: { au: 1184, ag: 22.1, li: 120, liCap: 215, cu: 2.1, jobs: 40515 }, // jobs: junio de 2026, serie SIACAM (datos.gob.ar)
             exp: {
                 y2025: { total: 6074, au: 4094, li: 911, ag: 785, cu: 13 },
                 ytd2026: { total: 7455, au: 4407, li: 1858, ag: 869, chg: 52.5, li_chg: 162.2 },
@@ -6286,8 +6286,8 @@
               en: ['Lithium output 2025', '116.6 kt LCE', '120 kt LCE (+62% y/y), seven operations', 'Updated'], src: 1 },
             { es: ['Capacidad instalada de litio', '200,8 kt LCE', '215 kt LCE; 269 kt previstas en 2026', 'Actualizado (portada, Oferta, Argentina hoy y modelo)'],
               en: ['Installed lithium capacity', '200.8 kt LCE', '215 kt LCE; 269 kt expected in 2026', 'Updated (home, Supply, Argentina today and model)'], src: 1 },
-            { es: ['Empleo minero directo', '39.311 puestos', '40.141 puestos formales (marzo de 2026), 13,2 % mujeres; 993 empresas', 'Actualizado (serie con ajuste metodológico)'],
-              en: ['Direct mining employment', '39,311 jobs', '40,141 formal jobs (March 2026), 13.2% women; 993 companies', 'Updated (series with methodological revision)'], src: 2 },
+            { es: ['Empleo minero directo', '39.311 puestos', '40.515 puestos formales (junio de 2026, +3,7 % interanual), 13,2 % mujeres', 'Actualizado el 20/12/2026 con la serie del SIACAM, que además revisó marzo de 40.141 a 40.486'],
+              en: ['Direct mining employment', '39,311 jobs', '40,515 formal jobs (June 2026, +3.7% y/y), 13.2% women', 'Updated on 20/12/2026 with the SIACAM series, which also revised March from 40,141 to 40,486'], src: 3 },
             { es: ['Reservas mundiales de litio en Argentina', '11,9 %', 'Cerca del 12 % (21 % de los recursos)', 'Coherente'],
               en: ['Argentina\u2019s share of world lithium reserves', '11.9%', 'About 12% (21% of resources)', 'Consistent'], src: 1 },
             { es: ['Horizonte del litio', 'Meta oficial: más de 600 kt hacia 2036', 'Proyección oficial: más de 400 kt en 2030 y 573 kt en 2035', 'Coherente: distinto año de referencia'],
@@ -6296,7 +6296,8 @@
         var CSRC = [
             { u: 'https://www.argentina.gob.ar/sites/default/files/2026.11_exportaciones_mineras_en_argentina.pdf', es: 'Exportaciones mineras, informe mensual de noviembre de 2026', en: 'Mining exports, November 2026 monthly report' },
             { u: 'https://www.argentina.gob.ar/sites/default/files/mercado_de_litio_2026-1.pdf', es: 'Mercado de litio, octubre de 2026', en: 'Lithium market, October 2026' },
-            { u: 'https://www.argentina.gob.ar/sites/default/files/2026.06_empleo_minero_en_argentina_1.pdf', es: 'Empleo minero en Argentina, informe de junio de 2026', en: 'Mining employment in Argentina, June 2026 report' }
+            { u: 'https://www.argentina.gob.ar/sites/default/files/2026.06_empleo_minero_en_argentina_1.pdf', es: 'Empleo minero en Argentina, informe de junio de 2026', en: 'Mining employment in Argentina, June 2026 report' },
+            { u: 'https://datos.gob.ar/dataset?q=SIACAM', es: 'Empleo del sector minero, serie SIACAM a junio de 2026 (copia del 27/11/2026)', en: 'Mining sector employment, SIACAM series to June 2026 (copy of 27/11/2026)' }
         ];
         var LGROUPS = { es: ['Recursos minerales', 'Geología', 'Agua', 'Amenazas naturales'], en: ['Mineral resources', 'Geology', 'Water', 'Natural hazards'] };
         var T = {
