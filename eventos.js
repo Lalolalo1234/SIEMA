@@ -4,8 +4,8 @@ window.SIEMA_EVENTS = {
  "metadata": {
   "title": "Mining Events Database",
   "description": "Upcoming mining conferences, exhibitions, and symposiums",
-  "last_updated": "2026-12-16",
-  "total_events": 86,
+  "last_updated": "2026-12-23",
+  "total_events": 87,
   "source": "CeProMinDB (lalolalo1234/CeProMinDB) + SIEMA"
  },
  "events": [
@@ -1808,6 +1808,33 @@ window.SIEMA_EVENTS = {
    "region": "Latin America",
    "siema": true,
    "notes": "Simposio científico internacional en Buenos Aires, organizado por la UBA, promotora de SIEMA."
+  },
+  {
+   "id": 1027,
+   "name": "Argentina Week 2027 — New York",
+   "type": "Misión comercial y de inversión",
+   "start_date": "2027-03-15",
+   "end_date": "2027-03-17",
+   "city": "New York",
+   "country": "USA",
+   "venue": "Nueva York (sede a confirmar)",
+   "organizer": "Gobierno argentino con JPMorgan Chase, Bank of America, Citibank y Kaszek; socios: AS/COA, U.S. Chamber of Commerce y AmCham Argentina",
+   "website": "https://www.forbesargentina.com/money/argentina-week-vuelve-nueva-york-2027-gobierno-busca-atraer-nuevas-inversiones-respaldo-grandes-bancos-n101840",
+   "focus": [
+    "minerales críticos",
+    "inversión",
+    "RIGI"
+   ],
+   "commodities": [
+    "copper",
+    "lithium",
+    "gold",
+    "silver",
+    "critical minerals"
+   ],
+   "region": "North America",
+   "siema": true,
+   "notes": "Segunda edición, 15–17/03/2027 (Forbes Argentina, 04/11/2026); la minería y los minerales críticos son uno de los ejes principales."
   },
   {
    "id": 1010,
